@@ -4,7 +4,7 @@ A clickable prototype of the proposed Careers and employability section of londo
 
 ## Open it
 
-Open `prototype/index.html` in a browser, or serve the folder (for example `python3 -m http.server` inside `prototype/`). The shell frames the pages at 1280 × 832 (Desktop) or 375 × 812 (Mobile); switch between them with the tabs or the left and right arrow keys.
+Open `prototype/index.html` in a browser, or serve the folder (for example `python3 -m http.server` inside `prototype/`). The shell frames the pages at 1280 × 832 (Desktop) or 375 × 812 (Mobile); switch between them with the tabs or the left and right arrow keys. Pick any page from the dropdown beside the tabs; it follows along as you click through.
 
 Pages link to each other through the sub navigation, the crumb trail and in-page links. Links to other parts of london.ac.uk open the live site in a new tab.
 
